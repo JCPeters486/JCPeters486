@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hey, I'm JCPeters486 🔧
 
-<!--
-**JCPeters486/JCPeters486** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data scientist who is into mechanical keyboards and dogs
 
-Here are some ideas to get you started:
+Hi there, I'm a software architect. Working mostly in HTML & CSS. Speaks Hungarian. Loves climbing and language learning.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Interests:** open source, debugging and developer tooling
+
+**Spoken languages:** Speaks Arabic, Romanian & a bit of English
+
+**Fun fact:** I once fixed a bug by deleting code.
+
+**Off-screen:** Big on woodworking. Usually outside when the weather cooperates.
+
+That's all for now — have a great day.
